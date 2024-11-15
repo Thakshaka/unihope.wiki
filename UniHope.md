@@ -43,7 +43,7 @@ To address these challenges, we developed UniHope to automate this complex proce
 
 The dataset comprises historical university course cutoff Z-scores across various districts and universities over multiple years. Each entry contains the stream, district, unique course code (unicode), course name, university, year, and Z-score cutoff. Currently, we manually populate this data by extracting information from past UGC handbooks, but we aim to automate this process in the future for better accuracy and efficiency.
 
-|             ![dataset.jpg](https://github.com/Thakshaka/UniHope/blob/main/assets/images/dataset.png)             |
+|             ![dataset.jpg](https://github.com/Thakshaka/UniHope/blob/main/assets/images/dataset.jpg)             |
 |    :-----------------------------------------------------------:    |
 |                            _Dataset_                                |
 
