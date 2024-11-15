@@ -27,7 +27,7 @@ To address these challenges, we developed UniHope to automate this complex proce
 
 ## Screenshots
 
-![Home Page](./assets/images/home.png)
+![Home Page](https://github.com/Thakshaka/UniHope/blob/main/assets/images/home.png)
 
 ![courses.png](./assets/images/courses.png) 
 
